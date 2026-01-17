@@ -1,4 +1,4 @@
-<h2 align="center">demo-site</h2>
+<h1 align="center">demo-site</h1>
 
 <p align="center"> <strong>A fully-featured local website built for UI & automation testing practice</strong><br/> Designed for <b>Playwright • Selenium • Cypress • QA Interviews</b> </p>
 
