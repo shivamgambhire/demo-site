@@ -2,42 +2,73 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Demo Test Website</title>
+  <title>Advanced Automation Demo Site</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <h1>Demo UI for Automation Testing</h1>
+<h1>Automation Practice Playground</h1>
 
-  <form id="demoForm">
-    <label>Username:</label>
-    <input type="text" id="username" placeholder="Enter username" />
-
-    <label>Password:</label>
-    <input type="password" id="password" />
-
-    <label>
-      <input type="checkbox" id="terms"> Accept Terms
-    </label>
-
-    <label>Gender:</label>
-    <input type="radio" name="gender" value="male"> Male
-    <input type="radio" name="gender" value="female"> Female
-
-    <label>Country:</label>
-    <select id="country">
-      <option value="">Select</option>
-      <option value="india">India</option>
-      <option value="usa">USA</option>
-    </select>
-
-    <br><br>
-    <button type="button" id="submitBtn">Submit</button>
-    <button type="button" id="alertBtn">Show Alert</button>
-  </form>
-
+<!-- Basic Form -->
+<section>
+  <h2>Basic Form</h2>
+  <input id="username" placeholder="Username" />
+  <input id="password" type="password" placeholder="Password" />
+  <button id="submitBtn">Submit</button>
   <p id="result"></p>
+</section>
 
-  <script src="script.js"></script>
+<!-- Dynamic Element -->
+<section>
+  <h2>Dynamic Element</h2>
+  <button id="loadBtn">Load Message (after 3s)</button>
+  <p id="dynamicText" style="display:none;">Loaded Successfully!</p>
+</section>
+
+<!-- Hidden Element -->
+<section>
+  <h2>Hidden → Visible</h2>
+  <button id="showHiddenBtn">Show Secret</button>
+  <p id="hiddenText" hidden>This was hidden earlier</p>
+</section>
+
+<!-- Modal -->
+<section>
+  <h2>Modal</h2>
+  <button id="openModal">Open Modal</button>
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <p>This is a modal popup</p>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+</section>
+
+<!-- Shadow DOM -->
+<section>
+  <h2>Shadow DOM Component</h2>
+  <shadow-box></shadow-box>
+</section>
+
+<!-- Dynamic Table -->
+<section>
+  <h2>Dynamic Table</h2>
+  <button id="addRow">Add Row</button>
+  <table border="1">
+    <thead>
+      <tr><th>ID</th><th>Name</th></tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</section>
+
+<!-- Toast -->
+<section>
+  <h2>Toast Message</h2>
+  <button id="toastBtn">Show Toast</button>
+  <div id="toast"></div>
+</section>
+
+<script src="script.js"></script>
 </body>
 </html>
