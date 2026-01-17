@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Test Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Demo UI for Automation Testing</h1>
+
+  <form id="demoForm">
+    <label>Username:</label>
+    <input type="text" id="username" placeholder="Enter username" />
+
+    <label>Password:</label>
+    <input type="password" id="password" />
+
+    <label>
+      <input type="checkbox" id="terms"> Accept Terms
+    </label>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+
+    <label>Country:</label>
+    <select id="country">
+      <option value="">Select</option>
+      <option value="india">India</option>
+      <option value="usa">USA</option>
+    </select>
+
+    <br><br>
+    <button type="button" id="submitBtn">Submit</button>
+    <button type="button" id="alertBtn">Show Alert</button>
+  </form>
+
+  <p id="result"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
