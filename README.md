@@ -18,6 +18,19 @@ This project is a **self-created local UI website** designed to practice **real-
 It includes **dynamic elements, Shadow DOM, modals, tables, and flaky UI behavior** — all in one place.
 
 ---
+How to run local server on your machine
+
+open terminal with proper path your project located in
+
+Run below command
+ **npx http-server**
+
+ you see below list with port number
+
+ open any link using same port number
+
+ and use your ready to use website 
+---
 
 ## 🧩 Features
 
